@@ -70,7 +70,7 @@
 </style>
 </head>
 <body>
-<script>try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}if(!location.hash){scrollTo(0,0);addEventListener('load',function(){scrollTo(0,0)})}</script>
+<script>(function(){try{if('scrollRestoration' in history)history.scrollRestoration='manual'}catch(e){}if(location.hash)return;var done=false,t=function(){if(!done)window.scrollTo(0,0)},stop=function(){done=true};['touchstart','wheel','keydown','pointerdown'].forEach(function(e){addEventListener(e,stop,{passive:true,once:true})});t();document.addEventListener('DOMContentLoaded',t);addEventListener('load',function(){t();[150,500,1200,2500].forEach(function(d){setTimeout(t,d)})});addEventListener('pageshow',function(e){if(e.persisted){done=false;t()}})})();</script>
 <nav><div class="wrap">
   <a class="mark" href="index.html" aria-label="ORI Dining, home"><img src="img/logo-ivory.png" alt="ORI Dining"></a>
   <ul><li><a href="index.html#companions">The companions</a></li><li><a href="index.html#evening">The experience</a></li><li><a href="for-restaurants.html" aria-current="page">For restaurants</a></li><li><a href="about.html">About</a></li></ul>
