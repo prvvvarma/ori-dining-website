@@ -1,10 +1,10 @@
 """Builds the extra pages of the premium site from one shared header and footer.
 Links point to premium-A.html (the home page on the D drive); publishing rewrites them to index.html."""
 import os, sys
-sys.path.insert(0, '/home/claude/scr')
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import menu
 
-OUT = '/mnt/user-data/outputs/website/02-concepts'
+OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 HOME = 'premium-A.html'
 MARK = '<svg viewBox="0 0 40 24" fill="none" stroke="#c6a66a" stroke-width="1.4" aria-hidden="true"><path d="M4 20h32"/><path d="M8 20a12 12 0 0 1 24 0"/><circle cx="20" cy="5" r="2" fill="#c6a66a" stroke="none"/></svg>'
 FONTS = '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">'
@@ -15,6 +15,7 @@ def head(title, desc, extra_css=''):
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} · ORI Dining</title>
 <link rel="icon" type="image/png" href="img/favicon.png">

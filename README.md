@@ -4,7 +4,7 @@
 
 The marketing website for ORI Dining, the dining companion for premium dining.
 
-**Private and confidential.** The companions, their artwork and all other content are the intellectual property of ORI Dining. Do not copy, share or publish any part of this repository.
+**© 2026 ORI Dining. All rights reserved.** This repository is public so the website can be viewed, but it is not open source. The companions, their artwork, the images and all other content are the intellectual property of ORI Dining. No licence is granted to copy, reuse or redistribute any part of it.
 
 ## What is here
 
