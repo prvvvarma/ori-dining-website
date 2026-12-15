@@ -19,10 +19,6 @@ The marketing website for ORI Dining, the dining companion for premium dining.
 | `img/` | Images, logos and companion artwork |
 | `tools/` | Source used to build the pages (`make_pages.py` generates the subpages) |
 
-## Hosting
-
-Static site with no build step. Cloudflare serves this folder as it is (`wrangler.jsonc`); `tools/` and this README are not published (`.assetsignore`). Search engines are told not to index it until launch (`robots.txt` and the `X-Robots-Tag` header in `_headers`).
-
 ## View it locally
 
 Plain HTML, CSS and JavaScript, with nothing to install. Open `index.html` in a browser, or serve the folder:
