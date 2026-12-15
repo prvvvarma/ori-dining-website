@@ -1,5 +1,8 @@
 CSS = """
 .mtoggle{display:none}
+.mtoggle,.mnav a{-webkit-tap-highlight-color:transparent}
+.mtoggle:focus,.mnav a:focus{outline:none}
+.mtoggle:focus-visible,.mnav a:focus-visible{outline:1px solid var(--champagne);outline-offset:4px}
 .mnav{display:none}
 @media (max-width:900px){
  nav .book{display:none}
@@ -42,8 +45,8 @@ def markup(home, cur=''):
   <p class="mcontact"><a href="mailto:sales@gi5.si">sales@gi5.si</a><br><a href="https://wa.me/971504079974" target="_blank" rel="noopener">+971 50 407 9974</a></p>
 </div>'''
 JS = """<script>(function(){var b=document.querySelector('.mtoggle'),m=document.getElementById('mnav'),r=document.documentElement;if(!b||!m)return;
-function set(o){r.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);b.firstElementChild.textContent=o?'Close':'Menu';if(o)m.querySelector('a').focus({preventScroll:true})}
-b.addEventListener('click',function(){set(!r.classList.contains('menu-open'))});
+function set(o,k){r.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);b.firstElementChild.textContent=o?'Close':'Menu';if(o&&k)m.querySelector('a').focus({preventScroll:true})}
+b.addEventListener('click',function(e){set(!r.classList.contains('menu-open'),e.detail===0)});
 m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&r.classList.contains('menu-open')){set(false);b.focus()}});
 matchMedia('(min-width:901px)').addEventListener('change',function(e){if(e.matches)set(false)});})();</script>"""

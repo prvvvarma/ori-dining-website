@@ -61,6 +61,9 @@ mark{background:rgba(198,166,106,.18);color:#f0d39a;padding:0 4px}
 @media (max-width:900px){.mark img{height:32px}}
 
 .mtoggle{display:none}
+.mtoggle,.mnav a{-webkit-tap-highlight-color:transparent}
+.mtoggle:focus,.mnav a:focus{outline:none}
+.mtoggle:focus-visible,.mnav a:focus-visible{outline:1px solid var(--champagne);outline-offset:4px}
 .mnav{display:none}
 @media (max-width:900px){
  nav .book{display:none}

@@ -120,8 +120,8 @@
   <div class="legal"><span>© 2026 ORI Dining. The product, the companions and their artwork are the intellectual property of ORI Dining. Sold and supported in the UAE by Gi5.si, our authorised commercial partner.</span><span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span></div>
 </div></footer>
 <script>(function(){var b=document.querySelector('.mtoggle'),m=document.getElementById('mnav'),r=document.documentElement;if(!b||!m)return;
-function set(o){r.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);b.firstElementChild.textContent=o?'Close':'Menu';if(o)m.querySelector('a').focus({preventScroll:true})}
-b.addEventListener('click',function(){set(!r.classList.contains('menu-open'))});
+function set(o,k){r.classList.toggle('menu-open',o);b.setAttribute('aria-expanded',o);b.firstElementChild.textContent=o?'Close':'Menu';if(o&&k)m.querySelector('a').focus({preventScroll:true})}
+b.addEventListener('click',function(e){set(!r.classList.contains('menu-open'),e.detail===0)});
 m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&r.classList.contains('menu-open')){set(false);b.focus()}});
 matchMedia('(min-width:901px)').addEventListener('change',function(e){if(e.matches)set(false)});})();</script>
