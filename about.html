@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About · ORI Dining</title>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<meta name="description" content="Why we built a dining companion for premium dining, and what we stand for.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.ah{position:relative;overflow:hidden;border-bottom:1px solid var(--hair);min-height:min(78vh,720px);display:flex;align-items:center}
+.ah img{position:absolute;right:0;top:0;width:68%;height:100%;object-fit:cover;object-position:50% 62%;transform:scale(1.06);animation:push 18s ease-out forwards}
+@keyframes push{to{transform:scale(1)}}
+.ah:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--night) 30%,rgba(15,17,21,.75) 50%,rgba(15,17,21,.1) 80%),linear-gradient(0deg,var(--night) 0%,rgba(15,17,21,0) 35%)}
+.ah .wrap{position:relative;z-index:2;padding-top:120px;padding-bottom:110px;width:100%}
+.ah p{color:#cfc9be;font-size:19px;line-height:1.6;max-width:24em;margin-top:24px}
+.story{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:80px;align-items:center}
+.story p{color:var(--mist);font-size:19px;line-height:1.75;max-width:32em}
+.story p+p{margin-top:20px}
+.story h2+p{margin-top:28px}
+.story figure{margin:0}
+.story figure img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:45% 50%}
+.story figcaption{font-family:var(--serif);font-style:italic;font-size:19px;color:var(--champagne);margin-top:14px}
+.cast{border-top:1px solid var(--hair)}
+.cast .top{display:flex;justify-content:space-between;align-items:end;gap:30px;flex-wrap:wrap}
+.cast .top a{font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid var(--champagne);padding-bottom:6px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:50px}
+.cards figure{margin:0;opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform .9s ease}
+.cards.in figure{opacity:1;transform:none}
+.cards figure:nth-child(2){transition-delay:.12s}.cards figure:nth-child(3){transition-delay:.24s}
+.cards .ph{aspect-ratio:4/5;overflow:hidden}
+.cards img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 8%;transition:transform 1.2s ease}
+.cards figure:hover img{transform:scale(1.04)}
+.cards figcaption{padding-top:18px}
+.cards b{display:block;font-family:var(--serif);font-weight:500;font-size:30px}
+.cards span{color:var(--mist);font-size:15px;letter-spacing:.04em}
+.vals{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:56px}
+.vals div{border-top:1px solid var(--stone);padding-top:22px}
+.vals i{display:block;font-family:var(--serif);font-style:italic;font-size:46px;line-height:1;color:var(--champagne-deep)}
+.vals h3{font-family:var(--serif);font-weight:500;font-size:28px;color:var(--ink);margin-top:18px}
+.vals p{font-size:16px;line-height:1.6;margin-top:10px}
+.where{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:70px;align-items:center}
+.where .crane{width:100%;max-width:300px;opacity:.9;justify-self:center}
+.where address{font-style:normal;color:var(--mist);font-size:18px;line-height:1.8;margin-top:30px}
+.where address a{color:var(--ivory)}
+@media (max-width:900px){
+ .ah{min-height:0}.ah img{width:100%;opacity:.7;object-position:60% 60%}
+ .ah:after{background:linear-gradient(0deg,var(--night) 0%,rgba(15,17,21,.55) 60%)}
+ .story,.where{grid-template-columns:1fr;gap:40px}
+ .cards{grid-template-columns:1fr 1fr 1fr;gap:10px}.cards b{font-size:21px}.cards span{font-size:12.5px}
+ .vals{grid-template-columns:1fr}
+ .cast .top a,.where address a{display:inline-block;padding:9px 0}
+ .where .crane{display:none}
+}
+@media (max-width:520px){.cards{grid-template-columns:1fr;gap:34px}.cards .ph{aspect-ratio:1/1}.cards b{font-size:28px}.cards span{font-size:15px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="mark" href="index.html" aria-label="ORI Dining, home"><img src="img/logo-ivory.png" alt="ORI Dining"></a>
+  <ul><li><a href="index.html#companions">The companions</a></li><li><a href="index.html#evening">The experience</a></li><li><a href="for-restaurants.html">For restaurants</a></li><li><a href="about.html" aria-current="page">About</a></li></ul>
+  <a class="book" href="index.html#demo">Book a private demo</a>
+</div></nav>
+
+<header class="ah"><img src="img/dish-sea-bass.jpg" alt="A plated sea bass on a candlelit restaurant table"><div class="wrap">
+  <div class="eyebrow">About</div>
+  <h1 style="margin-top:18px">Hospitality first.<br><em>Technology second.</em></h1>
+  <p>The best restaurants are remembered for how they make people feel.</p>
+</div></header>
+
+<section class="sec"><div class="wrap story">
+  <div><div class="eyebrow">Why we built it</div><h2 style="margin-top:16px">Every dish has a story worth telling.</h2>
+    <p>On a busy night, even the best team cannot tell every table where the fish came from, why the chef chose that spice, or which dessert is worth saving room for.</p>
+    <p>So the story stays in the kitchen, and the guest never hears it.</p></div>
+  <figure><img src="img/biz-chef.jpg" alt="A chef plating a dish with care" loading="lazy"><figcaption>Behind every plate, a craft worth sharing.</figcaption></figure>
+</div></section>
+
+<section class="sec cast"><div class="wrap">
+  <div class="top"><div><div class="eyebrow">So we created companions</div><h2 style="margin-top:16px">Personalities, <em>not software.</em></h2>
+    <p class="lead">They welcome guests in their own language and share the stories behind your food. Your team stays at the heart of the evening.</p></div>
+    <a href="index.html#companions">Meet the companions</a></div>
+  <div class="cards">
+    <figure><div class="ph" style="background:#fdeddf"><img src="img/rashid-0.jpg" alt="Rashid, an Emirati host companion" loading="lazy"></div><figcaption><b>Rashid</b><span>Gracious · generous · a born host</span></figcaption></figure>
+    <figure><div class="ph" style="background:#fde6dc"><img src="img/hana-0.jpg" alt="Hana, a graceful host companion" loading="lazy"></div><figcaption><b>Hana</b><span>Graceful · thoughtful · quietly playful</span></figcaption></figure>
+    <figure><div class="ph" style="background:#fde4d8"><img src="img/jassi-0.jpg" alt="Jassi Ji, a storytelling companion" loading="lazy"></div><figcaption><b>Jassi Ji</b><span>Warm · witty · full of stories</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section class="sec light"><div class="wrap">
+  <div class="eyebrow" style="color:var(--champagne-deep)">What we stand for</div>
+  <h2 style="margin-top:16px">Three promises.</h2>
+  <div class="vals">
+    <div><i>i</i><h3>People first</h3><p>The companion supports your team. It never replaces the warmth of real hospitality.</p></div>
+    <div><i>ii</i><h3>Your restaurant, your rules</h3><p>You approve what it says, and your staff stay in control of every order.</p></div>
+    <div><i>iii</i><h3>Respect for guests</h3><p>Guests choose when to talk. Their privacy is treated with care.</p></div>
+  </div>
+</div></section>
+
+<section class="sec"><div class="wrap where">
+  <img class="crane" src="img/crane.png" alt="" aria-hidden="true">
+  <div><div class="eyebrow">Where to find us</div><h2 style="margin-top:16px">Made in Dubai, <em>for restaurants everywhere.</em></h2><p class="lead">ORI Dining is sold and supported in the UAE by our authorised commercial partner, Gi5.si.</p>
+  <address>A5 Building, Dubai Digital Park, Dubai Silicon Oasis, UAE<br><a href="mailto:sales@gi5.si">sales@gi5.si</a> · <a href="https://wa.me/971504079974" target="_blank" rel="noopener">+971 50 407 9974</a></address></div>
+</div></section>
+<script>(function(){var c=document.querySelector('.cards');if(!('IntersectionObserver' in window)){c.classList.add('in');return}new IntersectionObserver(function(e,o){e.forEach(function(x){if(x.isIntersecting){c.classList.add('in');o.disconnect()}})},{threshold:.2}).observe(c)})();</script>
+
+<section class="signoff"><div class="wrap"><img class="so-logo" src="img/logo-ivory.png" alt="ORI Dining"><p class="so-tag">Intelligence with a human touch.</p></div></section>
+<footer><div class="wrap">
+  <div><b>ORI Dining</b><span>The dining companion for premium dining.</span></div>
+  <div><b>Explore</b><ul><li><a href="index.html">Home</a></li><li><a href="for-restaurants.html">For restaurants</a></li><li><a href="about.html">About</a></li><li><a href="index.html#demo">Book a private demo</a></li></ul></div>
+  <div><b>Contact</b><address><a href="mailto:sales@gi5.si">sales@gi5.si</a><br><a href="https://wa.me/971504079974" target="_blank" rel="noopener">+971 50 407 9974</a><br>A5 Building, Dubai Digital Park,<br>Dubai Silicon Oasis, UAE</address></div>
+  <div class="legal"><span>© 2026 ORI Dining. The product, the companions and their artwork are the intellectual property of ORI Dining. Sold and supported in the UAE by Gi5.si, our authorised commercial partner.</span><span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span></div>
+</div></footer>
+<script>document.addEventListener('contextmenu',e=>{if(e.target.closest('img'))e.preventDefault()});</script>
+</body>
+</html>

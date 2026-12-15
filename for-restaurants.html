@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>For restaurants · ORI Dining</title>
+<link rel="icon" type="image/png" href="img/favicon.png">
+<meta name="description" content="One subscription for a companion at every table: everything included, no commission on your sales.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.bh{position:relative;overflow:hidden;border-bottom:1px solid var(--hair)}
+.bh img{position:absolute;top:0;right:0;width:72%;height:100%;object-fit:cover;object-position:55% 40%;opacity:.9;transform:scale(1.08);animation:push 18s ease-out forwards}
+@keyframes push{to{transform:scale(1)}}
+.bh:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--night) 0%,rgba(15,17,21,.85) 38%,rgba(15,17,21,.2) 75%),linear-gradient(0deg,var(--night) 0%,rgba(15,17,21,0) 40%)}
+.bh .wrap{position:relative;z-index:2;padding-top:130px;padding-bottom:120px}
+.bh p{color:#cfc9be;font-size:19px;line-height:1.6;max-width:30em;margin-top:24px}
+.bh .acts{display:flex;flex-wrap:wrap;gap:22px;align-items:center;margin-top:40px}
+.bh .acts a.link{display:inline-block;padding:10px 0 6px;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;border-bottom:1px solid var(--champagne);padding-bottom:6px}
+.for{padding:64px 0 56px;border-bottom:1px solid var(--hair);overflow:hidden}
+.reel{margin:26px 0 22px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.track{display:flex;align-items:center;gap:38px;width:max-content;animation:reel 46s linear infinite}
+.reel:hover .track{animation-play-state:paused}
+.track span{font-family:var(--serif);font-style:italic;font-size:clamp(34px,4.2vw,60px);line-height:1.1;color:var(--ivory);white-space:nowrap}
+.track span:nth-of-type(even){color:var(--champagne)}
+.track i{flex:none;width:9px;height:9px;border:1px solid var(--champagne);transform:rotate(45deg)}
+@keyframes reel{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion: reduce){.track{animation:none;flex-wrap:wrap;width:auto;padding:0 44px}}
+.for p{color:var(--mist);font-size:16px}
+.inc{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--hair);border:1px solid var(--hair);margin-top:54px}
+.inc div{background:var(--night);padding:34px 30px;opacity:0;transform:translateY(14px);transition:opacity .8s ease,transform .8s ease}
+.inc.in div{opacity:1;transform:none}
+.inc div:nth-child(2){transition-delay:.1s}.inc div:nth-child(3){transition-delay:.2s}.inc div:nth-child(4){transition-delay:.3s}.inc div:nth-child(5){transition-delay:.4s}.inc div:nth-child(6){transition-delay:.5s}
+.inc svg{width:40px;height:40px;fill:none;stroke:var(--champagne);stroke-width:1.3;stroke-linecap:round;stroke-linejoin:round}
+.inc h3{font-family:var(--serif);font-weight:500;font-size:25px;margin:16px 0 8px}
+.inc p{color:var(--mist);font-size:15.5px;line-height:1.6}
+.valwrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;margin-top:50px}
+.kpic{margin:0}
+.kpic img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.kpic figcaption{font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.4;color:var(--champagne-deep);margin-top:14px}
+.val{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:1px solid var(--stone)}
+.val div{padding:28px 30px 28px 0;border-bottom:1px solid var(--stone)}
+.val div:nth-child(odd){border-right:1px solid var(--stone)}
+.val div:nth-child(even){padding-left:30px;padding-right:0}
+.val h3{font-family:var(--serif);font-weight:400;font-size:clamp(25px,2.2vw,32px);line-height:1.1;color:var(--ink)}
+.val p{font-size:16.5px;line-height:1.6;margin-top:10px}
+.steps4{display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin-top:56px}
+.steps4 > div{opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform .9s ease}
+.steps4.in > div{opacity:1;transform:none}
+.steps4 > div:nth-child(2){transition-delay:.15s}.steps4 > div:nth-child(3){transition-delay:.3s}.steps4 > div:nth-child(4){transition-delay:.45s}
+.steps4 figure{margin:0 0 20px;aspect-ratio:4/3;overflow:hidden;border:1px solid var(--hair)}
+.steps4 figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+.steps4 > div:hover figure img{transform:scale(1.04)}
+.steps4 > div > span{display:block;border-top:1px solid var(--hair);padding-top:16px}
+.steps4 span{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--champagne)}
+.steps4 h3{font-family:var(--serif);font-weight:500;font-size:26px;margin:8px 0 10px}
+.steps4 p{color:var(--mist);font-size:16px;line-height:1.6}
+.faq{max-width:860px}
+.faq details{border-bottom:1px solid var(--stone)}
+.faq details:first-of-type{border-top:1px solid var(--stone)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:24px 0;font-family:var(--serif);font-size:25px;color:var(--ink)}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";color:var(--champagne-deep);font-family:var(--sans);font-weight:300;font-size:26px;transition:transform .3s}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq details p{font-size:17px;line-height:1.7;padding:0 0 26px;max-width:40em}
+.endcta{text-align:center}
+.endcta h2{margin:16px auto 34px;max-width:14em}
+.endcta .acts{display:flex;justify-content:center;flex-wrap:wrap;gap:16px}
+@media (max-width:900px){.bh img{width:100%;opacity:.55}.bh .wrap{padding-top:80px;padding-bottom:80px}.inc{grid-template-columns:1fr}.valwrap{grid-template-columns:1fr;gap:30px}.kpic img{aspect-ratio:4/3}.val{grid-template-columns:1fr}.val div,.val div:nth-child(odd),.val div:nth-child(even){padding:26px 0;border-right:0}.steps4{grid-template-columns:1fr 1fr;gap:28px 20px}.faq summary{font-size:21px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="mark" href="index.html" aria-label="ORI Dining, home"><img src="img/logo-ivory.png" alt="ORI Dining"></a>
+  <ul><li><a href="index.html#companions">The companions</a></li><li><a href="index.html#evening">The experience</a></li><li><a href="for-restaurants.html" aria-current="page">For restaurants</a></li><li><a href="about.html">About</a></li></ul>
+  <a class="book" href="index.html#demo">Book a private demo</a>
+</div></nav>
+
+<header class="bh">
+  <img src="img/proto-table.jpg" alt="">
+  <div class="wrap">
+    <div class="eyebrow">For restaurants</div>
+    <h1 style="margin-top:18px">Exceptional dining.<br><em>Effortless investment.</em></h1>
+    <p>A companion at every table, with everything included in one simple subscription. You focus on your guests. We take care of the technology.</p>
+    <div class="acts"><a class="btn solid" href="index.html#demo">Book a private consultation</a><a class="link" href="#included">What is included</a></div>
+  </div>
+</header>
+
+<section class="for" aria-label="Made for">
+  <div class="wrap"><div class="eyebrow">Made for</div></div>
+  <div class="reel"><div class="track">
+    <span>Hotel restaurants</span><i></i><span>Fine dining</span><i></i><span>Premium casual dining</span><i></i><span>Cafes and lounges</span><i></i><span>Beach clubs</span><i></i><span>Restaurant groups</span><i></i>
+    <span aria-hidden="true">Hotel restaurants</span><i></i><span aria-hidden="true">Fine dining</span><i></i><span aria-hidden="true">Premium casual dining</span><i></i><span aria-hidden="true">Cafes and lounges</span><i></i><span aria-hidden="true">Beach clubs</span><i></i><span aria-hidden="true">Restaurant groups</span><i></i>
+  </div></div>
+  <div class="wrap"><p>From a single signature restaurant to a group across several cities.</p></div>
+</section>
+
+<section class="sec" id="included"><div class="wrap">
+  <div class="eyebrow">One subscription</div>
+  <h2 style="margin-top:16px">Everything included. Nothing to buy upfront.</h2>
+  <div class="inc">
+    <div><svg viewBox="0 0 40 40"><rect x="12" y="5" width="18" height="24" rx="2"/><path d="M12 22H7v12M7 34h8"/></svg><h3>The companion device</h3><p>A dedicated device on an elegant table-edge stand, at every table.</p></div>
+    <div><svg viewBox="0 0 40 40"><circle cx="20" cy="16" r="7"/><path d="M9 34c2-6 6-9 11-9s9 3 11 9"/><path d="M30 8l2-2M33 13h3"/></svg><h3>Your companion</h3><p>A personality, a voice and the languages your guests speak.</p></div>
+    <div><svg viewBox="0 0 40 40"><path d="M5 26h30M8 26a12 12 0 0 1 24 0"/><circle cx="20" cy="11" r="1.6"/><path d="M5 31h30"/></svg><h3>Menu discovery</h3><p>Personal recommendations and the stories behind your dishes.</p></div>
+    <div><svg viewBox="0 0 40 40"><rect x="9" y="5" width="22" height="30" rx="2"/><path d="M14 13h12M14 19h12M14 25h7"/><path d="M24 28l2.5 2.5L31 26"/></svg><h3>Ordering assistance</h3><p>Orders reach your kitchen and waiter screens, clearly.</p></div>
+    <div><svg viewBox="0 0 40 40"><circle cx="20" cy="13" r="6"/><path d="M8 34c1.5-7 6.5-11 12-11s10.5 4 12 11"/></svg><h3>Guest assistance</h3><p>A member of your team is always one tap away.</p></div>
+    <div><svg viewBox="0 0 40 40"><path d="M20 5v8M20 27v8M5 20h8M27 20h8M10 10l5 5M25 25l5 5M30 10l-5 5M15 25l-5 5"/></svg><h3>Always evolving</h3><p>New capabilities as the platform grows, with support from our team.</p></div>
+  </div>
+</div></section>
+
+<section class="sec light"><div class="wrap">
+  <div class="eyebrow" style="color:var(--champagne-deep)">The business of dining</div>
+  <h2 style="margin-top:16px">Designed around your guests.<br>Built for your business.</h2>
+  <div class="valwrap"><figure class="kpic"><img src="img/edge-folded.jpg" alt="The slim arm folded down at the table edge, leaving the table free"><figcaption>A slim arm clamps to the table edge. When it is not needed, it folds down out of the way, and the table stays yours.</figcaption></figure>
+  <div class="val">
+    <div><h3>Little upfront investment</h3><p>The device comes with the subscription. No large technology purchase.</p></div>
+    <div><h3>Predictable cost</h3><p>One monthly subscription per table, simple to plan and to scale.</p></div>
+    <div><h3>Your revenue stays yours</h3><p>No commission on food and beverage. Keep your payment arrangements.</p></div>
+    <div><h3>Natural opportunities</h3><p>Guests discover the special, the pairing and the dessert worth saving room for. Never pushy.</p></div>
+  </div></div>
+</div></section>
+
+<section class="sec"><div class="wrap">
+  <div class="eyebrow">How it works</div>
+  <h2 style="margin-top:16px">From first meeting to first evening.</h2>
+  <div class="steps4">
+    <div><figure><img src="img/biz-meet.jpg" alt="A restaurant manager and head chef looking at the companion at a set table"></figure><span>i</span><h3>Meet</h3><p>A private demonstration at your venue. See the evening from your guest’s side.</p></div>
+    <div><figure><img src="img/choose-companions.jpg" alt="Rashid, Hana and Jassi Ji, the companions to choose from"></figure><span>ii</span><h3>Choose</h3><p>Your companion, your languages and your look.</p></div>
+    <div><figure><img src="img/biz-chef.jpg" alt="A chef in black gloves plating sea bass with tweezers"></figure><span>iii</span><h3>Prepare</h3><p>Your menu, photos and stories go in. You approve every detail.</p></div>
+    <div><figure><img src="img/proto-guests.jpg" alt="The companion on its slim arm at the edge of a table as guests dine"></figure><span>iv</span><h3>Welcome guests</h3><p>Devices on your tables, screens for your team. The first evening begins.</p></div>
+  </div>
+</div></section>
+
+<section class="sec light"><div class="wrap">
+  <div class="eyebrow" style="color:var(--champagne-deep)">Questions</div>
+  <h2 style="margin:16px 0 44px">What restaurant teams ask us.</h2>
+  <div class="faq">
+    <details><summary>How is it priced?</summary><p>One monthly subscription per table, with the companion device included. Every establishment is different, so we tailor the arrangement with you in a private consultation.</p></details><details><summary>Do you take a commission on our sales?</summary><p>No. The subscription is all you pay. Your food and beverage revenue stays yours.</p></details><details><summary>Does it replace our staff?</summary><p>No. The companion looks after the moments in between: welcome, suggestions and stories. Your team stays at the heart of the service, and a guest can always ask for a person.</p></details><details><summary>Which languages does it speak?</summary><p>English, Arabic and Hindi today, with more languages coming soon.</p></details><details><summary>Do guests need an app or their phone?</summary><p>No. The companion is at the table. Guests simply talk or touch.</p></details><details><summary>Does it handle payments?</summary><p>No. Keep your existing payment arrangements. Orders go to your kitchen and waiter screens, and your team handles the bill as they do today.</p></details><details><summary>What about allergies?</summary><p>Allergy questions are handed straight to your staff, so a person always confirms them.</p></details><details><summary>Can we choose the companion?</summary><p>Yes. Choose the personality that suits your restaurant: Rashid, Hana or Jassi Ji. Subscribers receive new companions as the library grows.</p></details><details><summary>We run several venues. Does it scale?</summary><p>Yes. It suits a single signature restaurant as well as restaurant groups across several locations.</p></details>
+  </div>
+</div></section>
+
+<section class="sec endcta"><div class="wrap">
+  <div class="eyebrow">Private consultation · Dubai</div>
+  <h2>Bring the experience to your establishment.</h2>
+  <div class="acts"><a class="btn solid" href="index.html#demo">Book a private consultation</a><a class="btn" href="https://wa.me/971504079974" target="_blank" rel="noopener">Speak to our team</a></div>
+</div></section>
+<script>
+{const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;document.querySelectorAll('.inc,.steps4').forEach(g=>{if(rm){g.classList.add('in');return}new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){g.classList.add('in');o.disconnect()}}),{threshold:.2}).observe(g)})}
+</script>
+
+<section class="signoff"><div class="wrap"><img class="so-logo" src="img/logo-ivory.png" alt="ORI Dining"><p class="so-tag">Intelligence with a human touch.</p></div></section>
+<footer><div class="wrap">
+  <div><b>ORI Dining</b><span>The dining companion for premium dining.</span></div>
+  <div><b>Explore</b><ul><li><a href="index.html">Home</a></li><li><a href="for-restaurants.html">For restaurants</a></li><li><a href="about.html">About</a></li><li><a href="index.html#demo">Book a private demo</a></li></ul></div>
+  <div><b>Contact</b><address><a href="mailto:sales@gi5.si">sales@gi5.si</a><br><a href="https://wa.me/971504079974" target="_blank" rel="noopener">+971 50 407 9974</a><br>A5 Building, Dubai Digital Park,<br>Dubai Silicon Oasis, UAE</address></div>
+  <div class="legal"><span>© 2026 ORI Dining. The product, the companions and their artwork are the intellectual property of ORI Dining. Sold and supported in the UAE by Gi5.si, our authorised commercial partner.</span><span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span></div>
+</div></footer>
+<script>document.addEventListener('contextmenu',e=>{if(e.target.closest('img'))e.preventDefault()});</script>
+</body>
+</html>
