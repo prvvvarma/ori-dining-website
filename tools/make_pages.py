@@ -1,6 +1,8 @@
 """Builds the extra pages of the premium site from one shared header and footer.
 Links point to premium-A.html (the home page on the D drive); publishing rewrites them to index.html."""
-import os
+import os, sys
+sys.path.insert(0, '/home/claude/scr')
+import menu
 
 OUT = '/mnt/user-data/outputs/website/02-concepts'
 HOME = 'premium-A.html'
@@ -22,11 +24,12 @@ def head(title, desc, extra_css=''):
 <style>{extra_css}</style>
 </head>
 <body>
+<script>try{{if('scrollRestoration' in history)history.scrollRestoration='manual'}}catch(e){{}}if(!location.hash){{scrollTo(0,0);addEventListener('load',function(){{scrollTo(0,0)}})}}</script>
 <nav><div class="wrap">
   <a class="mark" href="{HOME}" aria-label="ORI Dining, home"><img src="img/logo-ivory.png" alt="ORI Dining"></a>
   <ul><li><a href="{HOME}#companions">The companions</a></li><li><a href="{HOME}#evening">The experience</a></li><li><a href="for-restaurants.html"{{cur_r}}>For restaurants</a></li><li><a href="about.html"{{cur_a}}>About</a></li></ul>
   <a class="book" href="{HOME}#demo">Book a private demo</a>
-</div></nav>
+  {{MENU}}</nav>
 '''
 
 
@@ -38,6 +41,7 @@ FOOT = f'''
   <div><b>Contact</b><address><a href="mailto:sales@gi5.si">sales@gi5.si</a><br><a href="https://wa.me/971504079974" target="_blank" rel="noopener">+971 50 407 9974</a><br>A5 Building, Dubai Digital Park,<br>Dubai Silicon Oasis, UAE</address></div>
   <div class="legal"><span>© 2026 ORI Dining. The product, the companions and their artwork are the intellectual property of ORI Dining. Sold and supported in the UAE by Gi5.si, our authorised commercial partner.</span><span><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a></span></div>
 </div></footer>
+''' + menu.JS + f'''
 <script>document.addEventListener('contextmenu',e=>{{if(e.target.closest('img'))e.preventDefault()}});</script>
 </body>
 </html>
@@ -45,7 +49,7 @@ FOOT = f'''
 
 
 def page(name, title, desc, body, css='', cur=None):
-    h = head(title, desc, css).replace('{cur_r}', ' aria-current="page"' if cur == 'r' else '').replace('{cur_a}', ' aria-current="page"' if cur == 'a' else '')
+    h = head(title, desc, css).replace('{MENU}', menu.markup(HOME, cur or '')).replace('{cur_r}', ' aria-current="page"' if cur == 'r' else '').replace('{cur_a}', ' aria-current="page"' if cur == 'a' else '')
     with open(os.path.join(OUT, name), 'w') as f:
         f.write(h + body + FOOT)
 
