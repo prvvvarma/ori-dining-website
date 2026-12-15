@@ -91,3 +91,5 @@ mark{background:rgba(198,166,106,.18);color:#f0d39a;padding:0 4px}
  nav .mnav ul a:hover{color:var(--champagne)}
 }
 @media (prefers-reduced-motion: reduce){.mnav,.mnav li,.mtoggle i:before,.mtoggle i:after{transition:none}}
+
+@media (max-width:700px){footer{font-size:14px}footer .legal{font-size:12.5px}}
